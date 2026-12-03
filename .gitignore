@@ -18,7 +18,9 @@ Thumbs.db
 # 日志文件
 *.log
 
-# Local-only docs
-AGENTS.md
+# Local-only docs & scratch
+.local/
+.env*
+redact.local.txt
 GEMINI.md
 CLAUDE.md
